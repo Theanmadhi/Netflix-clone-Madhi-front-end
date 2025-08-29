@@ -1,0 +1,28 @@
+.hero{ position: relative; }
+ .banner-img{ width:100%; mask-image: linear-gradient(to right,transparent,black 75%);
+     -weblit-mask-image: linear-gradient(to right,transparent,black 75%); }
+      .hero-caption{ position:absolute; width: 100%; padding-left: 6%; bottom:0; }
+       .caption-img{ width: 90%; max-width: 420px; margin-bottom: 30px; }
+        .hero-caption p{ max-width: 700px; font-size: 17px; margin-bottom: 20px; }
+         .hero-btns{ display: flex; gap: 10px; margin-bottom: 50px; }
+         
+         .hero-btns .btn img{ width:25px; }
+          .hero-btns .btn{ border: 0; outline: 0; padding: 8px 20px; display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 600; background: white; border-radius: 4px; cursor: pointer; } .hero-btns .btn.dark-btn{ color: #fff; background: #6d6d6eb3; } .hero-btns .btn:hover{ background: #ffffffbf;*/hover is used here because if we touch the button color off the button will change*/ } .hero-btns .btn.dark-btn:hover{ background: #6d6d6e66; } .more-cards{ padding: 6%; }}
+.home {
+  display: flex;              /* arrange horizontally */
+  flex-direction: row;        /* side by side */
+  overflow-x: auto;           /* horizontal scroll */
+  overflow-y: hidden;         /* prevent vertical scroll */
+  height: 100vh;              /* full screen height */
+  scroll-behavior: smooth;    /* smooth swipe */
+}
+
+.page-section {
+  min-width: 100vw;           /* take full screen width */
+  height: 100vh;              /* take full screen height */
+  flex-shrink: 0;             /* prevent shrinking */
+  overflow-y: auto;           /* allow inner scroll if content is tall */
+  padding: 20px;              /* optional spacing */
+  box-sizing: border-box;
+}
+
